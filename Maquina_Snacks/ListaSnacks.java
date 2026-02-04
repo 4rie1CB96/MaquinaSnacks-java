@@ -32,12 +32,3 @@ public class ListaSnacks {
     }
 
 }
-
-/**
- * Funcionalidades de la app
- * 
- * 1. Comprar snack
- * 2. Mostrar Ticket
- * 3. Agregar nuevo snack
- * 
- */
